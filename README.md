@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm DR-RAZE</h1>
+<h1 align="center">Hi 👋</h1>
 <h3 align="center">Cybersecurity Analyst | Malware Researcher | VAPT Enthusiast</h3>
 
 <!-- WORKING GIF -->
