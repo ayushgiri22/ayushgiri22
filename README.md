@@ -2,7 +2,7 @@
 <h3 align="center">Cybersecurity Analyst | Malware Researcher | VAPT Enthusiast</h3>
 
 <!-- WORKING GIF -->
-<img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/DR-raze-20/DR-raze-20/main/giphy.gif">
+<img align="right" alt="coding" width="400" src="./giphy.gif">
 
 
 ### 👨‍💻 About Me
@@ -47,13 +47,13 @@
 <h3>📊 GitHub Stats</h3>
 
 <!-- <p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dr-raze-20&layout=compact&theme=tokyonight" />
+<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushgiri22&layout=compact&theme=tokyonight" />
 </p>
 
 <p>&nbsp;
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=dr-raze-20&show_icons=true&theme=tokyonight" />
+<img align="center" src="https://github-readme-stats.vercel.app/api?username=ayushgiri22&show_icons=true&theme=tokyonight" />
 </p> -->
 
 <p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dr-raze-20&theme=tokyonight" />
+<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ayushgiri22&theme=tokyonight" />
 </p>
